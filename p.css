@@ -1,0 +1,393 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F3F0E8;
+    color: #252525;
+}
+
+header {
+    padding: 25px 8%;
+}
+
+nav h2 {
+    color: #245B43;
+    font-size: 28px;
+}
+
+nav h2 span {
+    color: #E58A42;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #245B43;
+    font-size: 26px;
+}
+
+.logo span {
+    color: #E58A42;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #252525;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #E58A42;
+}
+
+.nav-btn {
+    text-decoration: none;
+    background: #245B43;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #193F2F;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-tag {
+    color: #E58A42;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin: 25px 0;
+    color: #245B43;
+}
+
+.hero-content h1 span {
+    color: #E58A42;
+}
+
+.hero-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.primary-btn {
+    background: #245B43;
+    color: white;
+}
+
+.secondary-btn {
+    border: 1px solid #245B43;
+    color: #245B43;
+}
+
+.hero-note {
+    margin-top: 30px;
+    color: #777;
+    font-size: 13px;
+}
+
+.hero-note span {
+    color: #E58A42;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.mission {
+    padding: 90px 8%;
+    background: #FFFFFF;
+    text-align: center;
+}
+
+.section-tag {
+    color: #E58A42;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.mission-heading h2 {
+    font-size: 38px;
+    color: #245B43;
+    margin: 20px 0;
+}
+
+.mission-heading h2 span {
+    color: #E58A42;
+}
+
+.mission-heading p {
+    color: #777;
+    max-width: 550px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.mission-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.mission-card {
+    padding: 35px 25px;
+    background: #F3F0E8;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+}
+
+.mission-icon {
+    font-size: 35px;
+    color: #E58A42;
+    margin-bottom: 20px;
+}
+
+.mission-card h3 {
+    color: #245B43;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.ways {
+    padding: 90px 8%;
+    background: #F3F0E8;
+}
+
+.ways-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.ways-heading h2 {
+    font-size: 38px;
+    color: #245B43;
+    margin: 20px 0;
+}
+
+.ways-heading h2 span {
+    color: #E58A42;
+}
+
+.ways-heading p {
+    color: #777;
+    line-height: 1.8;
+}
+
+.ways-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.way-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.way-card:hover {
+    transform: translateY(-8px);
+}
+
+.way-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.way-info {
+    padding: 25px;
+}
+
+.way-info span {
+    color: #E58A42;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.way-info h3 {
+    color: #245B43;
+    margin: 15px 0;
+    font-size: 21px;
+}
+
+.way-info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.way-info a {
+    color: #245B43;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.way-info a:hover {
+    color: #E58A42;
+}
+
+.community {
+    padding: 100px 8%;
+    background: #FFFFFF;
+}
+
+.community-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.community-heading h2 {
+    font-size: 38px;
+    color: #245B43;
+    margin: 20px 0;
+}
+
+.community-heading h2 span {
+    color: #E58A42;
+}
+
+.community-heading p {
+    color: #777;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: auto;
+}
+
+.community-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.community-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background: #F3F0E8;
+    transition: 0.3s;
+}
+
+.community-card:hover {
+    transform: translateY(-7px);
+}
+
+.community-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.community-info {
+    padding: 25px;
+}
+
+.community-info span {
+    color: #E58A42;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.community-info h3 {
+    color: #245B43;
+    margin: 15px 0;
+    font-size: 21px;
+}
+
+.community-info p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.community-note {
+    text-align: center;
+    margin-top: 45px;
+    padding: 25px;
+    background: #F3F0E8;
+    border-radius: 8px;
+    color: #245B43;
+    font-weight: bold;
+}
+
+.footer {
+    background: #245B43;
+    color: #F3F0E8;
+    text-align: center;
+    padding: 25px 8%;
+    font-size: 13px;
+}
